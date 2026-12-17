@@ -1,0 +1,15 @@
+.scratch/
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.safetensors
+*.bin
+*.pt
+models/
+data/
+vendor/
+runs/
+*.building/
+*.log
+*key.txt

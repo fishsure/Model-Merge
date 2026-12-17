@@ -1,0 +1,156 @@
+{
+  "average": {
+    "sciknoweval_accuracy": 60.24691358024691,
+    "synlogic_accuracy": 58.857142857142854,
+    "scienceworld_score": 2.3842770753161076,
+    "scienceworld_success": 0.0,
+    "alfworld_seen": 59.285714285714285,
+    "alfworld_unseen": 58.95522388059702,
+    "webshop_score": 68.12619047619047,
+    "webshop_success": 64.5,
+    "avg": 48.544905104109084
+  },
+  "task_arithmetic": {
+    "sciknoweval_accuracy": 68.88888888888889,
+    "synlogic_accuracy": 65.71428571428571,
+    "scienceworld_score": 35.86586036283672,
+    "scienceworld_success": 60.47278724573941,
+    "alfworld_seen": 82.14285714285714,
+    "alfworld_unseen": 82.08955223880598,
+    "webshop_score": 82.96696428571427,
+    "webshop_success": 80.0,
+    "avg": 71.43843330794911
+  },
+  "ties": {
+    "sciknoweval_accuracy": 71.85185185185185,
+    "synlogic_accuracy": 68.85714285714286,
+    "scienceworld_score": 48.30951072017592,
+    "scienceworld_success": 67.12479384277076,
+    "alfworld_seen": 79.28571428571428,
+    "alfworld_unseen": 80.59701492537313,
+    "webshop_score": 23.682142857142853,
+    "webshop_success": 21.5,
+    "avg": 61.85503063146183
+  },
+  "dare_linear": {
+    "sciknoweval_accuracy": 69.87654320987654,
+    "synlogic_accuracy": 64.85714285714286,
+    "scienceworld_score": 38.48433205057724,
+    "scienceworld_success": 62.39692138537658,
+    "alfworld_seen": 82.85714285714286,
+    "alfworld_unseen": 83.5820895522388,
+    "webshop_score": 84.00446428571428,
+    "webshop_success": 81.5,
+    "avg": 72.37004473141735
+  },
+  "dare_ties": {
+    "sciknoweval_accuracy": 71.85185185185185,
+    "synlogic_accuracy": 65.14285714285714,
+    "scienceworld_score": 52.943375481033534,
+    "scienceworld_success": 69.7086311159978,
+    "alfworld_seen": 95.71428571428572,
+    "alfworld_unseen": 93.28358208955224,
+    "webshop_score": 65.43690476190476,
+    "webshop_success": 62.5,
+    "avg": 72.74045480252515
+  },
+  "ram": {
+    "sciknoweval_accuracy": 69.62962962962963,
+    "synlogic_accuracy": 68.85714285714286,
+    "scienceworld_score": 46.17537108301264,
+    "scienceworld_success": 65.695437053326,
+    "alfworld_seen": 81.42857142857143,
+    "alfworld_unseen": 85.82089552238806,
+    "webshop_score": 43.59821428571428,
+    "webshop_success": 41.0,
+    "avg": 65.76138860311565
+  },
+  "ram_plus": {
+    "sciknoweval_accuracy": 73.33333333333333,
+    "synlogic_accuracy": 69.42857142857143,
+    "scienceworld_score": 46.90709180868609,
+    "scienceworld_success": 66.19021440351843,
+    "alfworld_seen": 82.85714285714286,
+    "alfworld_unseen": 82.83582089552239,
+    "webshop_score": 40.316964285714285,
+    "webshop_success": 38.0,
+    "avg": 65.95972020835117
+  },
+  "sce": {
+    "sciknoweval_accuracy": 65.4320987654321,
+    "synlogic_accuracy": 56.0,
+    "scienceworld_score": 2.3661352391423858,
+    "scienceworld_success": 0.0,
+    "alfworld_seen": 32.857142857142854,
+    "alfworld_unseen": 19.402985074626866,
+    "webshop_score": 32.23303571428571,
+    "webshop_success": 30.0,
+    "avg": 35.51243254626339
+  },
+  "resmerge": {
+    "sciknoweval_accuracy": 62.22222222222222,
+    "synlogic_accuracy": 58.0,
+    "scienceworld_score": 2.3661352391423858,
+    "scienceworld_success": 0.0,
+    "alfworld_seen": 62.857142857142854,
+    "alfworld_unseen": 61.19402985074627,
+    "webshop_score": 78.81398809523809,
+    "webshop_success": 75.5,
+    "avg": 51.54956171523336
+  },
+  "cusd_ta": {
+    "sciknoweval_accuracy": 68.64197530864197,
+    "synlogic_accuracy": 62.285714285714285,
+    "scienceworld_score": 32.96206706981858,
+    "scienceworld_success": 58.933479934029684,
+    "alfworld_seen": 79.28571428571428,
+    "alfworld_unseen": 82.08955223880598,
+    "webshop_score": 83.59791666666666,
+    "webshop_success": 80.5,
+    "avg": 70.2097605581292
+  },
+  "dare_ties_svc": {
+    "sciknoweval_accuracy": 70.12345679012346,
+    "synlogic_accuracy": 66.57142857142857,
+    "scienceworld_score": 47.297416162726776,
+    "scienceworld_success": 66.73996701484332,
+    "alfworld_seen": 93.57142857142857,
+    "alfworld_unseen": 88.80597014925374,
+    "webshop_score": 75.41220238095238,
+    "webshop_success": 73.0,
+    "avg": 73.5247103473473
+  },
+  "scf_rkl": {
+    "sciknoweval_accuracy": 58.02469135802469,
+    "synlogic_accuracy": 51.142857142857146,
+    "scienceworld_score": 2.3661352391423858,
+    "scienceworld_success": 0.0,
+    "alfworld_seen": 44.285714285714285,
+    "alfworld_unseen": 33.582089552238806,
+    "webshop_score": 93.2330357142857,
+    "webshop_success": 91.5,
+    "avg": 47.92029008397168
+  },
+  "ta_sum": {
+    "sciknoweval_accuracy": 69.87654320987654,
+    "synlogic_accuracy": 64.85714285714286,
+    "scienceworld_score": 54.4194612424409,
+    "scienceworld_success": 70.03848268279275,
+    "alfworld_seen": 96.42857142857143,
+    "alfworld_unseen": 97.01492537313433,
+    "webshop_score": 85.56458333333332,
+    "webshop_success": 81.5,
+    "avg": 76.598783430133
+  },
+  "ta_search": {
+    "sciknoweval_accuracy": 69.62962962962963,
+    "synlogic_accuracy": 64.0,
+    "scienceworld_score": 53.68938977460143,
+    "scienceworld_success": 68.82902693787796,
+    "alfworld_seen": 96.42857142857143,
+    "alfworld_unseen": 96.26865671641791,
+    "webshop_score": 88.03958333333333,
+    "webshop_success": 84.5,
+    "avg": 76.66145412800044
+  }
+}

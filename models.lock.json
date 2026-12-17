@@ -1,0 +1,8 @@
+{
+  "Qwen/Qwen3.5-4B": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "fishsure/Qwen3.5-4B-alfworld-expert": "140b31cee960044d0a08d0c8fe5970e289d8d950",
+  "fishsure/Qwen3.5-4B-scienceworld-expert": "40e5efd34c7ea52a938c889870f1a4e8ec79a678",
+  "fishsure/Qwen3.5-4B-sciknoweval-expert": "86257b1c16a4d56d92f9195a0a323e1526673b90",
+  "fishsure/Qwen3.5-4B-synlogic-expert": "af353eab0b4b80abc72e9f4c04e4494f3c4243ce",
+  "fishsure/Qwen3.5-4B-webshop-expert": "69952fcec85cb340c2b14b6b85a7e622884503ad"
+}
